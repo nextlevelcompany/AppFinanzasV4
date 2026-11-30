@@ -1,0 +1,119 @@
+# ==============================================================================
+# .gitignore para Proyecto AppFinanzas (Full Stack: Spring Boot + Angular)
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 1. Informacion del Proyecto y Documentacion Academica (IGNORAR)
+# ------------------------------------------------------------------------------
+Informacion_proyecto/
+Informacion_proyecto/**
+DOCUMENTACION_*.md
+*DOCUMENTACION*
+*Documentacion*
+*Guion*
+Guion_*.md
+Informe_*
+Matriz_*
+
+# ------------------------------------------------------------------------------
+# 2. Archivos de Ofimatica y Presentaciones (Excel, Word, PowerPoint, PDF)
+# ------------------------------------------------------------------------------
+*.xlsx
+*.xls
+*.xlsm
+*.docx
+*.doc
+*.pptx
+*.ppt
+*.pdf
+*.csv
+~$*
+temp_*.xlsx
+*.tmp
+
+# ------------------------------------------------------------------------------
+# 3. Variables de Entorno, Secretos y Credenciales
+# ------------------------------------------------------------------------------
+.env
+.env.*
+.env*.local
+**/.env
+**/.env.*
+!.env.example
+!backend/.env.example
+
+# ------------------------------------------------------------------------------
+# 4. Backend (Java / Spring Boot / Gradle)
+# ------------------------------------------------------------------------------
+.gradle/
+**/.gradle/
+build/
+**/build/
+out/
+**/out/
+bin/
+**/bin/
+!gradle/wrapper/gradle-wrapper.jar
+!backend/gradle/wrapper/gradle-wrapper.jar
+*.class
+
+# ------------------------------------------------------------------------------
+# 5. Frontend (Angular / Node.js)
+# ------------------------------------------------------------------------------
+node_modules/
+**/node_modules/
+.angular/
+**/.angular/
+dist/
+**/dist/
+tmp/
+**/tmp/
+out-tsc/
+**/out-tsc/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.sass-cache/
+connect.lock
+coverage/
+
+# ------------------------------------------------------------------------------
+# 6. IDEs y Editores de Codigo
+# ------------------------------------------------------------------------------
+# VS Code
+.vscode/
+**/.vscode/
+
+# IntelliJ IDEA
+.idea/
+**/.idea/
+*.iws
+*.iml
+*.ipr
+
+# Eclipse / Spring Tool Suite (STS)
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings/
+**/.settings/
+.springBeans
+.sts4-cache
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+
+# ------------------------------------------------------------------------------
+# 7. Sistema Operativo y Logs
+# ------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+logs/
+**/logs/
