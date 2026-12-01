@@ -41,7 +41,7 @@ public class OperacionesFinancierasService {
     }
 
     // =========================================================================
-    // PROCESO DE NEGOCIO 1: Transferencia Atómica entre Cuentas (Intercuentas)
+    // PROCESO DE NEGOCIO 1: Transferencia entre Cuentas (Intercuentas)
     // =========================================================================
     @Transactional
     public OperacionResultadoDTO transferir(TransferenciaDTO req) {
